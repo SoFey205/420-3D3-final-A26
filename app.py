@@ -46,7 +46,7 @@ montreal.ajouter(Employe("Bob"))
 
 laval = Succursale("Laval")
 laval.ajouter(Employe("Carol"))
-
+ Partie A sur app
 quebec_ville = Succursale("Québec-Ville")
 quebec_ville.ajouter(Employe("David"))
 
