@@ -11,7 +11,7 @@ class Composite(ComposantVentes):
     def nom(self) -> str:
         return self._nom
 
-    def ajouter_succursale(self, enfant) -> None:
+    def ajouter(self, enfant) -> None:
         self.enfants.append(enfant)
     
     def ventes_totales(self) -> float:
